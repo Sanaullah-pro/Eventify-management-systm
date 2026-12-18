@@ -1,2 +1,2 @@
-# Elevator-control-system
-DSA semester project
+# Eventify-management-system
+Software engineering projec
